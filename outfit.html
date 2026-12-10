@@ -1,0 +1,77 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Outfit Planner | MyCloset</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <header class="navbar">
+        <div class="logo">MyCloset.</div>
+
+        <ul class="nav-menu">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="wardrobe.html">My Wardrobe</a></li>
+            <li><a href="outfit.html">Outfit Planner</a></li>
+            <li><a href="favorites.html">Favorites</a></li>
+            <li><a href="#">Calendar</a></li>
+        </ul>
+    </header>
+
+    <!-- Outfit Planner -->
+    <main class="outfit-page">
+
+        <section class="outfit-heading">
+            <p class="subtitle">CREATE YOUR OWN STYLE</p>
+            <h1>Outfit Planner</h1>
+            <p>Mix and match your clothes to create your perfect look.</p>
+        </section>
+
+        <section class="outfit-content">
+    <h2>Create Your Outfit</h2>
+
+    <div class="outfit-selector">
+        <label for="outfitName">Outfit Name</label>
+        <input
+            type="text"
+            id="outfitName"
+            placeholder="Example: Casual Sunday"
+        >
+
+        <label>Select Your Clothes</label>
+
+        <div class="outfit-selection" id="outfitSelection">
+            <p>Loading your wardrobe...</p>
+        </div>
+
+        <button class="main-btn" id="saveOutfitBtn" type="button">
+            Save Outfit
+        </button>
+    </div>
+
+    <div class="saved-outfits">
+        <h2>My Outfit Collection</h2>
+
+        <div class="outfit-container" id="outfitContainer">
+            <p>Your outfit collection will appear here.</p>
+        </div>
+    </div>
+</section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 MyCloset. Your Style, Your Way.</p>
+    </footer>
+
+    <script src="outfit.js"></script>
+</body>
+</html>

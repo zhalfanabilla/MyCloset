@@ -1,0 +1,61 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Style Calendar | MyCloset</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<header class="navbar">
+    <div class="logo">MyCloset.</div>
+    <ul class="nav-menu">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="wardrobe.html">My Wardrobe</a></li>
+        <li><a href="outfit.html">Outfit Planner</a></li>
+        <li><a href="favorites.html">Favorites</a></li>
+        <li><a href="calendar.html">Calendar</a></li>
+    </ul>
+</header>
+
+<main class="outfit-page">
+    <section class="outfit-heading">
+        <p class="subtitle">PLAN YOUR DAILY STYLE</p>
+        <h1>Style Calendar</h1>
+        <p>Organize your outfit ideas for every day.</p>
+    </section>
+
+    <section class="outfit-content">
+        <h2>Plan Your Outfit</h2>
+
+        <div class="calendar-form">
+            <label for="calendarDate">Choose Date</label>
+            <input type="date" id="calendarDate">
+
+            <label for="calendarOutfit">Choose Outfit</label>
+            <select id="calendarOutfit">
+                <option value="">Select an outfit</option>
+            </select>
+
+            <button id="saveCalendarBtn">Save Schedule</button>
+        </div>
+
+        <div class="saved-outfits">
+            <h2>My Style Schedule</h2>
+            <div class="outfit-container" id="calendarContainer">
+                Your style schedule will appear here.
+            </div>
+        </div>
+    </section>
+</main>
+
+<footer>
+    <p>© 2026 MyCloset. Your Style, Your Way.</p>
+</footer>
+
+<script src="calendar.js"></script>
+</body>
+</html>

@@ -1,0 +1,127 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Wardrobe - MyCloset</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <header>
+        <nav class="navbar">
+            <a href="index.html" class="logo">MyCloset.</a>
+
+            <ul class="nav-menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="wardrobe.html" class="active">My Wardrobe</a></li>
+                <li><a href="outfit.html">Outfit Planner</a></li>
+                <li><a href="#">Favorites</a></li>
+                <li><a href="#">Calendar</a></li>
+            </ul>
+
+            <a href="#" class="profile-btn">My Profile</a>
+        </nav>
+    </header>
+
+    <main class="wardrobe-page">
+
+        <section class="wardrobe-heading">
+            <p class="subtitle">YOUR PERSONAL COLLECTION</p>
+            <h1>My Wardrobe</h1>
+            <p>Keep all your favorite clothing items in one place.</p>
+
+            <button class="main-btn" type="button" id="addItemBtn">
+        + Add New Item
+    </button>
+        </section>
+
+
+<!-- FORM ADD ITEM -->
+<section class="add-item-form" id="addItemForm" hidden>
+
+    <h2>Add New Clothing Item</h2>
+
+    <form id="clothingForm">
+
+        <label for="itemName">Clothing Name</label>
+        <input type="text" id="itemName"
+               placeholder="Example: White Shirt" required>
+
+        <label for="itemCategory">Category</label>
+        <select id="itemCategory" required>
+            <option value="">Choose Category</option>
+            <option value="Tops">Tops</option>
+            <option value="Bottoms">Bottoms</option>
+            <option value="Dresses">Dresses</option>
+            <option value="Shoes">Shoes</option>
+            <option value="Accessories">Accessories</option>
+        </select>
+
+        
+<label for="itemImage">Clothing Photo</label>
+<input type="file" id="itemImage" accept="image/*">
+
+<div id="currentImagePreview" hidden>
+    <p>Current Photo:</p>
+    <img id="previewImage" src="" alt="Current Clothing Photo">
+</div>
+
+
+        <div class="form-buttons">
+            <button type="submit" class="main-btn">
+                Save Item
+            </button>
+
+            <button type="button" id="cancelItemBtn">
+                Cancel
+            </button>
+        </div>
+
+    </form>
+</section>
+
+        <section class="wardrobe-content">
+            <div class="section-title">
+                <p>MY COLLECTION</p>
+                <h2>All Clothing Items</h2>
+            </div>
+
+            <div class="wardrobe-filter">
+    <input
+        type="text"
+        id="searchInput"
+        placeholder="Search your clothes..."
+    >
+
+    <select id="categoryFilter">
+        <option value="All">All Categories</option>
+        <option value="Tops">Tops</option>
+        <option value="Bottoms">Bottoms</option>
+        <option value="Dresses">Dresses</option>
+        <option value="Shoes">Shoes</option>
+        <option value="Accessories">Accessories</option>
+    </select>
+</div>
+
+            <div class="wardrobe-container" id="wardrobeContainer">
+</div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© 2026 MyCloset. Your Style, Your Way.</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,693 @@
+
+/* GOOGLE FONT */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #FFF9F5;
+    color: #38292B;
+}
+
+/* WARNA UTAMA */
+:root {
+    --beige: #E8DCC6;
+    --rosy: #BC8F8F;
+    --dusty: #A66F73;
+    --deep-rose: #80545A;
+    --ivory: #FFF9F5;
+}
+
+/* NAVBAR */
+header {
+    background-color: var(--ivory);
+    padding: 22px 7%;
+    border-bottom: 1px solid #E8DCC6;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-family: 'Playfair Display', serif;
+    font-size: 28px;
+    font-weight: bold;
+    color: var(--deep-rose);
+    text-decoration: none;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.logo {
+    flex-shrink: 0;
+}
+
+.nav-menu {
+    display: flex;
+    list-style: none;
+    gap: 20px;
+    flex-wrap: nowrap;
+}
+
+.nav-menu li {
+    white-space: nowrap;
+}
+
+.nav-menu a {
+    text-decoration: none;
+    color: #806F70;
+    font-size: 12px;
+    transition: 0.3s;
+}
+
+.profile-btn {
+    flex-shrink: 0;
+    white-space: nowrap;
+}
+
+/* HERO */
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
+    padding: 65px 7%;
+}
+
+.hero-content {
+    flex: 1;
+}
+
+.subtitle {
+    color: var(--dusty);
+    font-size: 12px;
+    letter-spacing: 2px;
+    font-weight: bold;
+}
+
+.hero h1 {
+    font-family: 'Playfair Display', serif;
+    color: var(--deep-rose);
+    font-size: 65px;
+    line-height: 1.15;
+    margin: 20px 0;
+}
+
+.hero h1 span {
+    color: var(--dusty);
+    font-style: italic;
+}
+
+.description {
+    color: #806F70;
+    font-size: 14px;
+    line-height: 1.9;
+    max-width: 480px;
+}
+
+.main-btn {
+    display: inline-block;
+    margin-top: 28px;
+    background-color: var(--deep-rose);
+    color: white;
+    padding: 14px 25px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-size: 13px;
+    transition: 0.3s;
+}
+
+.main-btn:hover {
+    background-color: var(--dusty);
+    transform: translateY(-3px);
+}
+
+.hero-image {
+    flex: 1;
+}
+
+.hero-image img {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+    border-radius: 180px 180px 20px 20px;
+}
+
+/* SUMMARY */
+.summary {
+    padding: 40px 7% 70px;
+}
+
+.section-title {
+    margin-bottom: 25px;
+}
+
+.section-title p {
+    color: var(--dusty);
+    font-size: 11px;
+    letter-spacing: 2px;
+}
+
+.section-title h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 35px;
+    color: var(--deep-rose);
+    margin-top: 8px;
+}
+
+.summary-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.summary-card {
+    background-color: white;
+    padding: 25px;
+    border-radius: 18px;
+    border: 1px solid #E8DCC6;
+}
+
+.summary-card h3 {
+    color: #806F70;
+    font-size: 13px;
+    font-weight: normal;
+}
+
+.summary-card p {
+    color: var(--deep-rose);
+    font-family: 'Playfair Display', serif;
+    font-size: 35px;
+    margin-top: 10px;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 25px;
+    border-top: 1px solid #E8DCC6;
+    color: #806F70;
+    font-size: 12px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 850px) {
+    .nav-menu {
+        gap: 12px;
+    }
+
+    .hero {
+        flex-direction: column;
+    }
+
+    .hero h1 {
+        font-size: 48px;
+    }
+
+    .summary-container {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 600px) {
+    .navbar {
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .nav-menu {
+        order: 3;
+        width: 100%;
+        flex-wrap: wrap;
+    }
+
+    .profile-btn {
+        padding: 9px 14px;
+    }
+
+    .hero-image img {
+        height: 300px;
+    }
+}
+
+
+/* MY WARDROBE PAGE */
+
+.wardrobe-page {
+    min-height: 70vh;
+    padding: 65px 7%;
+}
+
+.wardrobe-heading {
+    text-align: center;
+    padding: 30px 0 60px;
+}
+
+.wardrobe-heading h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 55px;
+    color: var(--deep-rose);
+    margin: 15px 0;
+}
+
+.wardrobe-heading > p:not(.subtitle) {
+    color: #806F70;
+    font-size: 14px;
+}
+
+.wardrobe-content {
+    margin-top: 20px;
+}
+
+.wardrobe-empty {
+    background-color: white;
+    border: 1px solid var(--beige);
+    border-radius: 18px;
+    padding: 65px 20px;
+    text-align: center;
+    margin-top: 25px;
+}
+
+.wardrobe-empty h3 {
+    font-family: 'Playfair Display', serif;
+    color: var(--deep-rose);
+    font-size: 25px;
+}
+
+.wardrobe-empty p {
+    color: #806F70;
+    font-size: 13px;
+    margin-top: 10px;
+}
+
+
+/* ADD ITEM FORM */
+
+.add-item-form {
+    background: white;
+    border: 1px solid var(--beige);
+    border-radius: 18px;
+    padding: 30px;
+    max-width: 600px;
+    margin: 0 auto 50px;
+}
+
+.add-item-form[hidden] {
+    display: none;
+}
+
+.add-item-form h2 {
+    font-family: 'Playfair Display', serif;
+    color: var(--deep-rose);
+    margin-bottom: 25px;
+}
+
+.add-item-form label {
+    display: block;
+    margin: 15px 0 8px;
+    font-size: 13px;
+    color: #806F70;
+}
+
+.add-item-form input,
+.add-item-form select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid var(--beige);
+    border-radius: 8px;
+    font-family: 'Poppins', sans-serif;
+}
+
+.form-buttons {
+    display: flex;
+    gap: 12px;
+    margin-top: 25px;
+}
+
+.form-buttons button {
+    cursor: pointer;
+}
+
+
+/* WARDROBE COLLECTION */
+
+.wardrobe-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    margin-top: 25px;
+}
+
+.clothing-card {
+    background: white;
+    border: 1px solid var(--beige);
+    border-radius: 15px;
+    overflow: hidden;
+}
+
+.clothing-card img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+}
+
+.clothing-info {
+    padding: 18px;
+}
+
+.clothing-info h3 {
+    font-family: 'Playfair Display', serif;
+    color: var(--deep-rose);
+    font-size: 20px;
+}
+
+.clothing-info p {
+    color: #806F70;
+    font-size: 13px;
+    margin-top: 5px;
+}
+
+.delete-btn {
+    margin-top: 15px;
+    padding: 8px 15px;
+    border: none;
+    border-radius: 20px;
+    background: var(--deep-rose);
+    color: white;
+    cursor: pointer;
+}
+
+@media (max-width: 850px) {
+    .wardrobe-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .wardrobe-container {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Search dan Filter My Wardrobe */
+.wardrobe-filter {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    margin: 25px 0;
+}
+
+.wardrobe-filter input,
+.wardrobe-filter select {
+    padding: 13px 16px;
+    border: 1px solid var(--beige);
+    border-radius: 10px;
+    background: white;
+    font-family: 'Poppins', sans-serif;
+    font-size: 13px;
+    color: #806F70;
+}
+
+.wardrobe-filter input {
+    flex: 1;
+}
+
+.wardrobe-filter select {
+    width: 220px;
+    cursor: pointer;
+}
+
+@media (max-width: 600px) {
+    .wardrobe-filter {
+        flex-direction: column;
+    }
+
+    .wardrobe-filter select {
+        width: 100%;
+    }
+}
+
+/* OUTFIT PLANNER PAGE */
+.outfit-page {
+    min-height: 70vh;
+    padding: 65px 7%;
+}
+
+.outfit-heading {
+    text-align: center;
+    padding: 30px 0 60px;
+}
+
+.outfit-heading h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 55px;
+    color: var(--deep-rose);
+    margin: 15px 0;
+}
+
+.outfit-heading > p:not(.subtitle) {
+    color: #806F70;
+    font-size: 14px;
+}
+
+.outfit-content {
+    margin-top: 20px;
+}
+
+.outfit-content h2 {
+    font-family: 'Playfair Display', serif;
+    color: var(--deep-rose);
+    font-size: 28px;
+    margin-bottom: 25px;
+}
+
+.outfit-container {
+    background: white;
+    border: 1px solid var(--beige);
+    border-radius: 18px;
+    padding: 60px 20px;
+    text-align: center;
+    color: #806F70;
+}
+
+/* OUTFIT SELECTOR */
+.outfit-selector {
+    background: white;
+    border: 1px solid var(--beige);
+    border-radius: 18px;
+    padding: 30px;
+    max-width: 700px;
+    margin: 0 auto 60px;
+}
+
+.outfit-selector label {
+    display: block;
+    margin: 18px 0 8px;
+    font-size: 13px;
+    color: #806F70;
+}
+
+.outfit-selector input {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid var(--beige);
+    border-radius: 8px;
+    font-family: 'Poppins', sans-serif;
+}
+
+.outfit-selection {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    margin: 20px 0;
+}
+
+.outfit-selection label {
+    margin: 0;
+}
+
+.saved-outfits {
+    margin-top: 50px;
+}
+
+@media (max-width: 600px) {
+    .outfit-selection {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* PILIHAN PAKAIAN OUTFIT */
+.outfit-item-option {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+    padding: 12px;
+    background: #FFF9F5;
+    border: 1px solid var(--beige);
+    border-radius: 12px;
+    cursor: pointer;
+    text-align: center;
+}
+
+.outfit-item-option input {
+    width: auto;
+    cursor: pointer;
+}
+
+.outfit-item-option img {
+    width: 100%;
+    height: 140px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.outfit-item-option span {
+    font-size: 13px;
+    font-weight: 500;
+    color: var(--deep-rose);
+}
+
+.outfit-item-option small {
+    font-size: 11px;
+    color: #806F70;
+}
+
+/* HASIL OUTFIT */
+.saved-outfit-card {
+    background: white;
+    border: 1px solid var(--beige);
+    border-radius: 15px;
+    padding: 20px;
+    text-align: left;
+}
+
+.saved-outfit-card h3 {
+    font-family: 'Playfair Display', serif;
+    color: var(--deep-rose);
+    font-size: 21px;
+    margin-bottom: 15px;
+}
+
+.saved-outfit-images {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.saved-outfit-images img {
+    width: 110px;
+    height: 130px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.saved-outfit-card .delete-btn {
+    margin-top: 20px;
+}
+
+.outfit-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    padding: 25px;
+    text-align: left;
+}
+
+@media (max-width: 600px) {
+    .outfit-container {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+/* STYLE CALENDAR */
+
+.calendar-form {
+    background: white;
+    border: 1px solid var(--beige);
+    border-radius: 18px;
+    padding: 30px;
+    max-width: 700px;
+    margin: 0 auto 60px;
+}
+
+.calendar-form label {
+    display: block;
+    margin: 18px 0 8px;
+    font-size: 13px;
+    color: #806F70;
+}
+
+.calendar-form input,
+.calendar-form select {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid var(--beige);
+    border-radius: 8px;
+    font-family: 'Poppins', sans-serif;
+    background: #FFF9F5;
+}
+
+.calendar-form button {
+    margin-top: 25px;
+    padding: 13px 25px;
+    background: var(--deep-rose);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-family: 'Poppins', sans-serif;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.calendar-form button:hover {
+    background: var(--dusty);
+}
+
+.calendar-form input:focus,
+.calendar-form select:focus {
+    outline: 1px solid var(--rosy);
+}
+
+.saved-outfits > h2 {
+    margin-bottom: 25px;
+}
+
+#calendarContainer .saved-outfit-card p {
+    color: #806F70;
+    font-size: 13px;
+    margin-bottom: 15px;
+}
+
+
+/* CURRENT CLOTHING PHOTO PREVIEW */
+
+#currentImagePreview {
+    margin-top: 20px;
+}
+
+#currentImagePreview p {
+    color: #806F70;
+    font-size: 13px;
+    margin-bottom: 10px;
+}
+
+#previewImage {
+    width: 130px;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 10px;
+    border: 1px solid var(--beige);
+}
